@@ -31,6 +31,13 @@ tags: [auth, env, ci, kaneo, ops]
 - GitHub Actions workflow `.github/workflows/test.yml` on PRs to `master`.
 - Path-filtered **unit** (pytest) and **sqlite** smoke; aggregate **CI** gate allows skipped jobs on docs-only PRs.
 
+## Git authorship
+
+- Author/committer identity on this repo: **Logan Ruddick** `<101421557+lruddick@users.noreply.github.com>` (`lruddick`).
+- Do **not** use `bonyfish` / `Bonyfish` (any case) in author name, email, or `Co-authored-by:` trailers.
+- Cursor/cloud hosts may auto-append a bonyfish co-author trailer — strip it before push (`git commit --amend` / message edit). Prefer Logan’s noreply address above when a human co-author trailer is required.
+- History was scrubbed on 2026-11-15 (master + published branches/tags); do not reintroduce bonyfish metadata.
+
 ## Kaneo (ALM)
 
 - Workspace **GSSC Web**; project **GSSC LangGraph** / slug **GLG**.

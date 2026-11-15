@@ -33,6 +33,7 @@ This project does **not** ship role agent profiles under `.agents/agents/` (no r
 - Smoke assistants (`health`, `conversation`) stay model-free; specialists may use optional xAI synthesis when `XAI_API_KEY` is set.
 - Never commit secrets. Keep tokens out of git / `mcp.json`. Protocol’s `skill.md` maps to Cursor’s `SKILL.md` here.
 - Default git branch is **`master`** (not `main`).
+- Git authorship must be **Logan Ruddick** (`lruddick` / `101421557+lruddick@users.noreply.github.com`) only. Never use `bonyfish` / `Bonyfish` as author, committer, or `Co-authored-by:` trailer. If the host appends a bonyfish trailer, strip it before push (or amend). Preferred co-author when needed: `Co-authored-by: Logan Ruddick <101421557+lruddick@users.noreply.github.com>`.
 
 ## Kaneo board (project GLG)
 
