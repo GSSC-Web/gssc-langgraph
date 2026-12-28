@@ -1,6 +1,6 @@
 # gssc-langgraph agent guidelines
 
-Layout follows the [Dot Agents Protocol](https://dotagentsprotocol.com). This file is the project source of truth (not a duplicate root `AGENTS.md`).
+Layout follows the [Dot Agents Protocol](https://dotagentsprotocol.com). This file is the project source of truth; root `AGENTS.md` only points here.
 
 ## Overview
 
